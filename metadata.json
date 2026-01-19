@@ -1,0 +1,7 @@
+{
+  "name": "Swasthya Sathi",
+  "description": "A smart health companion for rural youth, providing health tracking, AI-powered medical report summaries, hygiene assessments, and health education.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
